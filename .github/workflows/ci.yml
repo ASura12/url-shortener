@@ -31,5 +31,5 @@ jobs:
       - name: Smoke test with Postgres and Redis
         run: |
           SECRET_KEY=ci-secret-key-that-is-long-enough-1234567890 docker compose up -d --build --wait
-          curl --fail --retry 10 --retry-delay 2 --retry-connrefused http://localhost:8000/health
+                    curl --fail --retry 10 --retry-delay 2 --retry-all-errors http://localhost:8000/health
           docker compose down -v
