@@ -107,8 +107,8 @@ The script reports throughput and p50/p95/p99 latency. Run both modes on your ow
 
 | Mode | Throughput (req/s) | p50 (ms) | p95 (ms) | p99 (ms) |
 |---|---|---|---|---|
-| Redis cache on | _your result_ | | | |
-| Cache off (PostgreSQL only) | _your result_ | | | |
+| Redis cache on | 198 req/s | 74.91 ms | 164.84 ms | 264.89 ms |
+| Cache off (PostgreSQL only) | 202 req/s | 78.00 ms | 129.91 ms | 217.39 ms |
 
 ## Tests
 
